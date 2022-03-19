@@ -4,6 +4,7 @@ Welcome to the Tensor wiki!
 * [Tensor library home page](Tensor)
 * [Tensor Initialization](Tensor-Initialization)
 * [Access to tensor data](Tensor-Accessment)
+* [Tensor operation](Tensor-Operation)
 
 ## Computer Vision
 * [Load and save image](Image-IO)

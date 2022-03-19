@@ -1,4 +1,3 @@
-## Image I/O
 Use `stb_image` library
 
 ### Load image

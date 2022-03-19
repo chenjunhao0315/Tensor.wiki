@@ -1,6 +1,5 @@
-## Image Drawing
 Now use the code from [OpenCV](https://github.com/opencv/opencv), all the function work the same as it
-#### Line
+### Line
 Draw line on image
 * `line(img,  point1, point2, color, thickness = 1, line_type = LINE_8, shift = 0);`    Draw a straight line form point1 to point2 using `Bresenham algorithm`
 
@@ -12,7 +11,7 @@ otter::cv::line(img, otter::cv::Point(10, 10), otter::cv::Point(40, 40), otter::
 otter::cv::save_image(img, "test");
 ```
 
-#### Circle
+### Circle
 Draw circle on image
 * `circle(img, center, radius, color, thickness = 1, line_type = LINE_8, shift = 0)`    Draw a circle with given center and radius
 
@@ -24,7 +23,7 @@ otter::cv::circle(img, otter::cv::Point(25, 25), 10, otter::cv::Color(255, 0, 0)
 otter::cv::save_image(img, "test");
 ```
 
-#### Rectangle
+### Rectangle
 Draw rectangle on image
 * `rectangle(img, point1, point2, color, thickness = 1, line_type = LINE_8, shift = 0);`    Draw a rectangle with left top point1 to bottom right point2
 * `rectangle(img, rect, color, thickness = 1, line_type = LINE_8, shift = 0);`    Draw a rectangle with given rectangle position
@@ -43,12 +42,12 @@ otter::cv::rectangle(img, otter::cv::Rect(10, 10, 30, 30), otter::cv::Color(255,
 otter::cv::save_image(img, "test");
 ```
 
-#### Put Text
+### Put Text
 Put text on image
 * `putText(img, string, point, font_face, font_scale, color, thickness = 1, line_type = LINE_8, shift = 0)`    Put text from left top point with given font_face and font_scale
 * `putText(img, string, point, font_face, pixelHeight, color, thickness = 1, line_type = LINE_8, shift = 0)`    Put text from left top point with given font_face and pixelHeight
 
-##### Font face
+#### Font face
 
 * `FONT_HERSHEY_SIMPLEX`    normal size sans-serif font
 * `FONT_HERSHEY_PLAIN`        small size sans-serif font

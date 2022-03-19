@@ -1,4 +1,4 @@
-## Drawing
+## Image Drawing
 Now use the code from [OpenCV](https://github.com/opencv/opencv), all the function work the same as it
 #### Line
 Draw line on image

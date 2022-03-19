@@ -13,3 +13,4 @@ Welcome to the Tensor wiki!
 ## Neural Network
 * [Neural Network home page](Neural-Network)
 * [Construct a network](Network-Construct)
+* [Network Propagation](Network-Propagation)

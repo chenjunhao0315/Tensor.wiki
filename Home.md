@@ -1,4 +1,5 @@
 Welcome to the Tensor wiki!
 
 ## Computer Vision
-* [Load and save image](Image-I/O)
+* [Load and save image](Image-IO)
+* [Drawing on image](Image-Drawing)

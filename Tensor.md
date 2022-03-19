@@ -1,7 +1,6 @@
-## Tensor
 It is a tensor library which suports symbolic operation.
 
-### Data type
+## Data type
 Tensor support seven data types and we use `ScalarType` to indicate which data type stored in `Tensor`. Below is the conversion table
 ```
 ScalarType::Byte   -> uint8_t

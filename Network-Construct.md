@@ -3,7 +3,7 @@
 Declear the nerual network.
 
 ```cpp
-Net nn;
+Net net;
 ```
 
 ## Add layers
@@ -12,7 +12,13 @@ It will add layer to neural network, checking the structure of input tensor at s
 * [Supported Layers](Supported-layers)
 
 ```cpp
-nn.addLayer(LayerOption{{"type", "XXX"}, {"option", "YYY"}, {"input", "ZZZ"}, {"name", "WWW"}});    // The options are unordered
+net.addLayer(LayerOption{{"type", "XXX"}, {"option", "YYY"}, {"input", "ZZZ"}, {"name", "WWW"}});    // The options are unordered
+```
+
+For example,
+
+```c++
+net.addLayer(otter::LayerOption{{"type", "Convolution"}, {"name", "conv_1"}, {"out_channels", "16"}, {"kernel", "3"}, {"padding", "1"}, {"stride", "2"}, {"batchnorm", "true"}, {"activation", "LRelu"}});
 ```
 
 ## Construct network
@@ -20,7 +26,7 @@ nn.addLayer(LayerOption{{"type", "XXX"}, {"option", "YYY"}, {"input", "ZZZ"}, {"
 It will construct the static computation graph of neural network automatically, but not checking is it reasonable or not.
 
 ```cpp
-nn.compile();
+net.compile();
 ```
 
 ## Network summary
@@ -28,5 +34,5 @@ nn.compile();
 Show the breif detail between layer and layer.
 
 ```cpp
-nn.summary();    // Show network shape
+net.summary();    // Show network shape
 ```

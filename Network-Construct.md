@@ -9,7 +9,7 @@ Net nn;
 ## Add layers
 
 It will add layer to neural network, checking the structure of input tensor at some layer, for instance, Concat layer, the input width and height should be the same as all input.
-* [Supported Layers](Supported layers)
+* [Supported Layers](Supported-layers)
 
 ```cpp
 nn.addLayer(LayerOption{{"type", "XXX"}, {"option", "YYY"}, {"input", "ZZZ"}, {"name", "WWW"}});    // The options are unordered

@@ -38,5 +38,6 @@ A simple neural network
 ## Supported Model
 * YOLO-fastest
 
-## Network Construct
+## Network Operation
 * [Construct a network](Network-Construct)
+* [Data propagation](Network-Propagation)

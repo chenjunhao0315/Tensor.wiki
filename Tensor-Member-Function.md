@@ -252,4 +252,34 @@ cout << t1 << endl;
 ```
 
 ## Random
-### uniform
+### uniform distribution
+Fill the tensor with uniform distribution `from=from to=to`
+* `Tensor.uniform_(from, to) -> Tensor&`
+```c++
+auto t1 = otter::empty({1, 3, 3}, otter::ScalarType::Float);
+
+t1.uniform_(-10, 10);
+
+cout << t1 << endl;
+//(1,.,.) = 
+//  9.0097  0.3851 -7.2486
+// -2.5745 -1.1471  5.6077
+//  5.2257  1.5392 -4.6469
+//[ FloatType{1,3,3} ]
+```
+
+### normal distribution
+Fill the tensor with normal distribution `mean=mean std=std`
+* `Tensor.normal_(mean, std)`
+```c++
+auto t1 = otter::empty({1, 3, 3}, otter::ScalarType::Float);
+
+t1.normal_(0, 1);
+
+cout << t1 << endl;
+//(1,.,.) = 
+//  0.3495 -0.8002 -1.1741
+// -1.7065 -1.3658 -0.4467
+// -0.3777  1.0415 -0.7888
+//[ FloatType{1,3,3} ]
+```

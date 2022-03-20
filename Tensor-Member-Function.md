@@ -251,6 +251,29 @@ cout << t1 << endl;
 //[ FloatType{1,3,3} ]
 ```
 
+### zero
+zero out the tensor
+* `Tensor.zero_() -> Tensor&`
+```c++
+auto t1 = otter::randn({1, 3, 3}, otter::ScalarType::Float);
+
+cout << t1 << endl;
+
+t1.zero_();
+
+cout << t1 << endl;
+//(1,.,.) = 
+// -2.5697 -1.5796 -0.9148
+// -1.2958 -1.2380 -0.5764
+// -0.4632  0.4414  0.4574
+//[ FloatType{1,3,3} ]
+//(1,.,.) = 
+//  0  0  0
+//  0  0  0
+//  0  0  0
+//[ FloatType{1,3,3} ]
+```
+
 ## Random
 ### uniform distribution
 Fill the tensor with uniform distribution `from=from to=to`

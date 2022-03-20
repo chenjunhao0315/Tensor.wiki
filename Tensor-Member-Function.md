@@ -209,6 +209,7 @@ cout << t2 << endl;
 ```
 
 ## Type conversion
+### to
 Convert data dtype in Tensor with casting.
 * `Tensor.to(dtype) -> Tensor`
 ```c++

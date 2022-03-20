@@ -1,6 +1,6 @@
 ## Type conversion
 Convert data dtype in Tensor with casting.
-`Tensor.to(dtype) -> Tensor`
+* `Tensor.to(dtype) -> Tensor`
 ```c++
 auto t1 = otter::tensor({1.5, 2.5, 3.5});
 cout << t1 << endl;

@@ -1,4 +1,5 @@
 ## Resize
+### resize
 Resize a tensor with given `shape`
 * `Tensor.resize_(shape) -> Tensor&`
 * `Tensor.resize_as_(Tensor) -> Tensor&`

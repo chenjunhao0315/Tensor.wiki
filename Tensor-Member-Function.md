@@ -226,3 +226,30 @@ cout << t2 << endl;
 // 3
 //[ IntType{3} ]
 ```
+
+## Fill
+### fill
+Fill the tensor with given value
+* `Tensor.fill_(value) -> Tensor&`
+```c++
+auto t1 = otter::zeros({1, 3, 3}, otter::ScalarType::Float);
+
+cout << t1 << endl;
+
+t1.fill_(2);
+
+cout << t1 << endl;
+//(1,.,.) = 
+//  0  0  0
+//  0  0  0
+//  0  0  0
+//[ FloatType{1,3,3} ]
+//(1,.,.) = 
+//  2  2  2
+//  2  2  2
+//  2  2  2
+//[ FloatType{1,3,3} ]
+```
+
+## Random
+### uniform

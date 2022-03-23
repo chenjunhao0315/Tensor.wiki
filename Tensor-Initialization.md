@@ -102,6 +102,8 @@ cout << t1 << endl;
 ```
 
 ## linspace
+`#include "TensorFactory.hpp"`
+
 Create a tensor with linspace like numpy
 * `otter::linspace(start, end, steps, dtype)`
 ```c++
@@ -121,6 +123,8 @@ cout << t1 << endl;
 ```
 
 ## range
+`#include "TensorFactory.hpp"`
+
 Create a tensor with range data, the difference between linspace is that the `step` in range is the `value` increase not the `division size`
 * `otter::range(start, end, step, dtype)`
 ```c++

@@ -1,4 +1,6 @@
 ## empty
+`#include "TensorFactory.hpp"`
+
 Create an empty tensor with uninitialized data.
 * `otter::empty(shpae, dtype)`
 * `otter::empty_like(Tensor)`
@@ -8,6 +10,8 @@ auto t2 = otter::empty_like(t1);
 ```
 
 ## ones
+`#include "TensorFactory.hpp"`
+
 Create an tensor with all elements has value `1`
 * `otter::ones(shape, dtype)`
 * `otter::ones_like(Tensor)`
@@ -17,6 +21,8 @@ auto t2 = otter::ones_like(t1);
 ```
 
 ## zeros
+`#include "TensorFactory.hpp"`
+
 Create an tensor with all elements has value `0`
 * `otter::zeros(shape, dtype)`
 * `otter::zeros_like(Tensor)`
@@ -26,6 +32,8 @@ auto t2 = otter::zeros_like(t1);
 ```
 
 ## full
+`#include "TensorFactory.hpp"`
+
 Create an tensor with all element has value we pass in
 * `otter::full(shpae, value, dtype)`
 ```c++
@@ -33,6 +41,8 @@ auto t1 = otter::full({1, 3, 28, 28}, value, otter::ScalarType::Float);
 ```
 
 ## rand
+`#include "TensorFactory.hpp"`
+
 Create an tensor with `random uniform distribution [0, 1]` value
 * `otter::rand(shape, Dtype)`
 ```c++
@@ -47,6 +57,8 @@ cout << t1 << endl;
 ```
 
 ## randn
+`#include "TensorFactory.hpp"`
+
 Create an tensor with `random normal distribution mean = 0 std = 1` value
 * `otter::randn(shape, Dtype)`
 ```c++
@@ -61,6 +73,8 @@ cout << t1 << endl;
 ```
 
 ## initializer list
+`#include "TensorMaker.hpp"`
+
 Create a tensor with initializer list value
 * `otter::tensor(initializer_list, dtype)`
 ```c++
@@ -73,6 +87,8 @@ cout << t1 << endl;
 ```
 
 ## from blob
+`#include "TensorMaker.hpp"`
+
 Create a tensor with data from outer data. **Note**: It didn't copy the data.
 * `otter::form_blob(data, shape, dtype)`
 ```c++

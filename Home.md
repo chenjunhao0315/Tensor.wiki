@@ -6,6 +6,7 @@ Welcome to the Tensor wiki!
 * [Access to tensor data](Tensor-Accessment)
 * [Tensor member function](Tensor-Member-Function)
 * [Tensor operation](Tensor-Operation)
+* [Tensor function like convolution...](Tensor-Function)
 
 ## Computer Vision
 * [Load and save image](Image-IO)

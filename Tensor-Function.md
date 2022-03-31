@@ -24,7 +24,7 @@ And the output shape is calculated as,
 
 <img src="https://render.githubusercontent.com/render/math?math={H_{out}=\left\lfloor\dfrac{H_{in} + 2\times \stride[0]-\dilation[0]\times(\kernel\_\size[0] - 1) - 1}{\stride[0]} \+ 1\right\rfloor}#gh-light-mode-only">
 <img src="https://render.githubusercontent.com/render/math?math={\color{white}H_{out}=\left\lfloor\dfrac{H_{in} + 2\times \stride[0]-\dilation[0]\times(\kernel\_\size[0] - 1) - 1}{\stride[0]} \+ 1\right\rfloor}#gh-dark-mode-only">
-
+<br>
 <img src="https://render.githubusercontent.com/render/math?math={W_{out}=\left\lfloor\dfrac{W_{in} + 2\times \stride[1]-\dilation[1]\times(\kernel\_\size[1] - 1) - 1}{\stride[1]} \+ 1\right\rfloor}#gh-light-mode-only">
 <img src="https://render.githubusercontent.com/render/math?math={\color{white}W_{out}=\left\lfloor\dfrac{W_{in} + 2\times \stride[1]-\dilation[1]\times(\kernel\_\size[1] - 1) - 1}{\stride[1]} \+ 1\right\rfloor}#gh-dark-mode-only">
 

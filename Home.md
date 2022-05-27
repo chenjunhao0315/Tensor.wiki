@@ -16,3 +16,6 @@ Welcome to the Tensor wiki!
 * [Neural Network home page](Neural-Network)
 * [Construct a network](Network-Construct)
 * [Network Propagation](Network-Propagation)
+
+## Build for iOS with Xcode
+* [Command line](Build-for-iOS-with-Xcode)

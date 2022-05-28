@@ -72,6 +72,24 @@ cout << t1 << endl;
 //[ FloatType{1,3,3} ]
 ```
 
+## eye
+* `otter::eye(n, dtype)`
+* `otter::eye(n, m, dtype)`
+
+Create a tensor with diagonal elements with `1`
+```c++
+auto t1 = otter::eye(2, otter::ScalarType::Float);
+cout << t1 << endl;
+// 1  0
+// 0  1
+//[ FloatType{2,2} ]
+auto t2 = otter::eye(2, 3, otter::ScalarType::Float);
+cout << t2 << endl;
+// 1  0  0
+// 0  1  0
+//[ FloatType{2,3} ]
+```
+
 ## initializer list
 `#include "TensorMaker.hpp"`
 

@@ -1,4 +1,6 @@
-A simple neural network
+## A simple neural network
+
+Now, inference only. Maybe later will support simple training...
 
 ## Supported Layers
 
@@ -9,6 +11,7 @@ A simple neural network
 #### Vision layers
 
 * Convolution layer (depthwise support)
+* Deconvolution layer (depthwise support)
 * MaxPool layer
 * UpSample layer
 
@@ -28,15 +31,21 @@ A simple neural network
 
 * Concat layer (multi layers)
 * ShortCut layer (single layer)
+* Slice layer
 
 #### Loss layers
 
 #### Special layers
 
+* Yolov3DetectionOutput layer
+* NanodetPlusDetectionOutput layer
+
 ## Supported Trainers
 
 ## Supported Model
-* YOLO-fastest
+* YOLO-fastest [https://github.com/dog-qiuqiu/Yolo-Fastest]
+* Nanodet-plus [https://github.com/RangiLyu/nanodet]
+* Simplepose [https://github.com/dog-qiuqiu/Ultralight-SimplePose]
 
 ## Network Operation
 * [Construct a network](Network-Construct)

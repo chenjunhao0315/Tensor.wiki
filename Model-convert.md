@@ -1,0 +1,2 @@
+* ncnn2otter
+     * The tool provide in `tools/ncnn/`, which provides a basic conversion and there is lots of work need to do, but with this tool, we can convert most of layer into `otter` format. With the knowledge of the algorithm, we can simply adjust the network to workable param.

@@ -43,9 +43,9 @@ Now, inference only. Maybe later will support simple training...
 ## Supported Trainers
 
 ## Supported Model
-* YOLO-fastest [https://github.com/dog-qiuqiu/Yolo-Fastest]
-* Nanodet-plus [https://github.com/RangiLyu/nanodet]
-* Simplepose [https://github.com/dog-qiuqiu/Ultralight-SimplePose]
+* [YOLO-fastest](https://github.com/dog-qiuqiu/Yolo-Fastest)
+* [Nanodet-plus](https://github.com/RangiLyu/nanodet)
+* [Simplepose](https://github.com/dog-qiuqiu/Ultralight-SimplePose)
 
 ## Network Operation
 * [Construct a network](Network-Construct)
